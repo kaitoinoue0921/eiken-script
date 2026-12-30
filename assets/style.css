@@ -1,16 +1,16 @@
 :root{
-  --bg:#f2f3ee;
-  --surface:#ffffff;
-  --surface-2:#eceee6;
+  --bg:#f6f3ec;
+  --surface:#f6f3ec;
+  --surface-2:#ebe6da;
   --ink:#20281f;
   --ink-soft:#57604f;
-  --rule:#d7d9cd;
+  --rule:#d3cec3;
   --rule-strong:#b9bcaa;
   --must:#a6392a;
   --must-soft:#f4ded9;
-  --core:#a17a2e;
+  --core:#80611f;
   --core-soft:#f1e6cd;
-  --skip:#6b7280;
+  --skip:#626873;
   --skip-soft:#e6e8e3;
   --ok:#3a7a4e;
   --ok-soft:#dcebe0;
